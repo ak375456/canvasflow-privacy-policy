@@ -3,15 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - CanvasFlow</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>Privacy Policy | Canvio: Infinite Canvas</title>
     <style>
         :root {
             --background-color: #f8f9fa;
             --text-color: #212529;
-            --primary-color: #007bff;
+            --primary-color: #075ebf;
             --card-background: #ffffff;
             --border-color: #dee2e6;
             --header-color: #343a40;
@@ -29,7 +26,7 @@
         }
 
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: system-ui, sans-serif;
             background-color: var(--background-color);
             color: var(--text-color);
             line-height: 1.7;
@@ -167,137 +164,56 @@
             }
         }
 
+        header h1 { line-height: 1.2; }
+        header p { color: #464e59; margin: .6rem 0 0; }
+        a { text-decoration: underline; overflow-wrap: anywhere; }
+        code { overflow-wrap: anywhere; }
     </style>
 </head>
 <body>
 
     <div class="container">
         <header>
-            <h1>CanvasFlow Privacy Policy</h1>
-            <p>Last Updated: <span id="last-updated"></span></p>
+            <h1>Privacy Policy for Canvio: Infinite Canvas</h1>
+            <p>Developed and published by <strong>aftab fazal qayum</strong></p>
+            <p>Android app · <code>com.lexur.canvasflow</code></p>
+            <p>Last updated 15 December 2026</p>
         </header>
-
         <main>
-            <!-- Introduction -->
-            <section id="introduction">
-                <h2>Our Commitment to Your Privacy</h2>
-                <p>
-                    Welcome to CanvasFlow. This application is designed, developed, and maintained by a solo developer dedicated to providing a powerful creative tool while respecting your privacy.
-                </p>
-                <p>
-                    This policy outlines our principles regarding information. The core principle is simple: <strong>CanvasFlow collects no personal data and includes no user analytics or tracking whatsoever.</strong> Your creations and your activity within the app are yours alone.
-                </p>
+            <section>
+                <h2>Your canvases</h2>
+                <p>This policy applies to <a href="https://play.google.com/store/apps/details?id=com.lexur.canvasflow">Canvio: Infinite Canvas on Google Play</a>. You can use Canvio without creating an account. Canvio stores your projects and settings on your device. The developer does not receive a copy of your canvases or sell your personal data.</p>
+                <p>Canvio uses the text, drawings, photos, documents and other files you add to display and edit your projects. When you give microphone permission and start recording, Canvio saves the audio in the app’s local storage so you can play it back. You can revoke microphone access in Android settings.</p>
             </section>
-            
-            <!-- Data Collection -->
-            <section id="data-collection">
-                <h2>Information We Do Not Collect</h2>
-                <p>
-                    CanvasFlow is built to be a private space for your ideas. We do not collect, store, transmit, or have access to any personally identifiable information (PII). This includes, but is not limited to:
-                </p>
-                <ul>
-                    <li>Your name, email address, or contact details.</li>
-                    <li>Your device identifiers, location data, or IP address.</li>
-                    <li>Any content you create within the app (images, text, drawings, etc.). All data is stored locally on your device unless you choose to export it.</li>
-                    <li>Usage data, analytics, crash reports, or performance metrics tied to you as an individual.</li>
-                </ul>
+            <section>
+                <h2>When information leaves your device</h2>
+                <p><strong>Sharing and exports.</strong> When you export or share content, the destination you select receives it. Other apps and cloud storage providers handle those copies under their own policies.</p>
+                <p><strong>Web links.</strong> When Canvio loads a web page or online content, the site receives the requested address, your IP address and browser information. Websites may use cookies or local storage. Avoid entering sensitive information on sites you do not trust.</p>
+                <p><strong>Text recognition.</strong> Google ML Kit processes images on your device to extract text. It sends technical data to Google over HTTPS for diagnostics and usage analytics. This includes app and device details, an installation identifier, feature events, input and output sizes, performance measurements and errors. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosures</a>.</p>
+                <p><strong>Pro purchases.</strong> Google Play processes payments. Canvio uses purchase information from Google Play to verify and restore Pro access and saves your unlock status locally. The developer does not receive your payment card details. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
             </section>
-
-            <!-- Feedback Feature -->
-            <section id="feedback">
-                <h2>Anonymous Feedback</h2>
-                <p>
-                    CanvasFlow includes a feature that allows you to provide valuable feedback, such as bug reports or feature requests. When you submit feedback, this information is sent to the developer.
-                </p>
-                <p>
-                    <strong>This process is completely anonymous.</strong> The feedback system does not attach any personal or device information to your submission. Its sole purpose is to help improve the application for everyone.
-                </p>
+            <section>
+                <h2>Storage, security and deletion</h2>
+                <p>Canvio uses Android’s app storage protections for its local database and private files. Depending on your settings, Android may back up app data or transfer it to a new device. Your device lock and backup settings help protect these copies.</p>
+                <p>Projects stay on your device until you delete them or clear app data. Use the canvas menu to delete a project. To remove all local app data, including any remaining imported files and recordings, clear Canvio’s storage in Android settings or uninstall the app.</p>
+                <p>Deleting app data does not remove original files, exported copies, backups or Google Play purchase records. Manage those separately with the service that holds them.</p>
             </section>
-            
-            <!-- Third-party Libraries -->
-            <section id="dependencies">
-                <h2>Dependencies and Third-Party Libraries</h2>
-                <p>
-                    To provide its rich feature set, CanvasFlow relies on several industry-standard software libraries. These are essential for the app's functionality and are not used for tracking or data collection purposes. Below is a transparent list of these dependencies.
-                </p>
-                <div class="dependency-list">
-                    <div>
-                        <h3>Google & Android Jetpack Libraries</h3>
-                        <ul>
-                            <li>AndroidX Core & Activity</li>
-                            <li>AndroidX Lifecycle & Navigation</li>
-                            <li>AndroidX Room (Local Database)</li>
-                            <li>Compose UI, Material3, Graphics</li>
-                            <li>ConstraintLayout & SplashScreen</li>
-                            <li>Dagger Hilt (Dependency Injection)</li>
-                            <li>Firebase Firestore (for potential future cloud features you control)</li>
-                            <li>Google ML Kit (Text Recognition)</li>
-                            <li>Google Gson (Data Parsing)</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3>Third-Party Libraries</h3>
-                        <ul>
-                            <li>Coil (Image Loading)</li>
-                            <li>Jsoup (HTML Parsing for weblinks)</li>
-                            <li>Accompanist (Compose Utilities)</li>
-                        </ul>
-                    </div>
-                </div>
+            <section>
+                <h2>Privacy questions and requests</h2>
+                <p>Contact aftab fazal qayum at <a href="mailto:ak375456@gmail.com">ak375456@gmail.com</a> with questions or requests about access or deletion. If you email the developer, your email address and any information you include are used to respond to your request. Please do not send private canvas content unless necessary.</p>
+                <p>Updates to this policy will appear on this page with a revised date.</p>
             </section>
-            
-            <!-- Responsibility -->
             <section id="responsibility">
                 <h2>Developer Responsibility & Intellectual Property</h2>
                 <p>
-                    As the sole developer, I am solely responsible for the application's codebase and its intended function. However, you, the user, are responsible for the content you create and how you use the app. Any illegal or malicious use of CanvasFlow is strictly your responsibility.
+                    As the sole developer, I am solely responsible for the application's codebase and its intended function. However, you, the user, are responsible for the content you create and how you use the app. Any illegal or malicious use of Canvio: Infinite Canvas is strictly your responsibility.
                 </p>
                 <p>
                     All assets, including the application's name, logo, user interface design, and original code, are the intellectual property of the developer.
                 </p>
             </section>
-
-            <!-- Compliance -->
-            <section id="compliance">
-                <h2>International Compliance</h2>
-                <p>
-                    While CanvasFlow does not collect personal data, it is designed with global privacy standards in mind. We aim to comply with the principles and requirements of major data protection regulations, including:
-                </p>
-                <ul>
-                    <li>The General Data Protection Regulation (GDPR) in Europe.</li>
-                    <li>The California Consumer Privacy Act (CCPA) and related regulations in the United States.</li>
-                    <li>The Personal Information Protection and Electronic Documents Act (PIPEDA) in Canada.</li>
-                    <li>The Data Protection Act in the United Kingdom.</li>
-                </ul>
-            </section>
-
-            <!-- Changes to Policy -->
-            <section id="changes">
-                <h2>Changes to This Privacy Policy</h2>
-                <p>
-                    This Privacy Policy may be updated from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.
-                </p>
-            </section>
-
         </main>
     </div>
-
-    <footer>
-        <p>&copy; <span id="current-year"></span> CanvasFlow. All Rights Reserved.</p>
-    </footer>
-
-    <script>
-        // Set the last updated date dynamically
-        document.addEventListener('DOMContentLoaded', function() {
-            const lastUpdatedElem = document.getElementById('last-updated');
-            const currentYearElem = document.getElementById('current-year');
-            const now = new Date();
-            
-            const options = { year: 'numeric', month: 'long', day: 'numeric' };
-            lastUpdatedElem.textContent = now.toLocaleDateString('en-US', options);
-            currentYearElem.textContent = now.getFullYear();
-        });
-    </script>
-
+    <footer><p>© 2026 aftab fazal qayum · Canvio: Infinite Canvas</p></footer>
 </body>
 </html>
